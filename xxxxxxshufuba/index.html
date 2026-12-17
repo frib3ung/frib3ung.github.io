@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XXXxxx孰妇_XXXxxx孰妇品牌理念_孰妇工艺与生活美学</title>
+<meta name="description" content="XXXxxx孰妇品牌官方网站，介绍XXXxxx孰妇产品系列、手作工艺、面料材质、穿搭指南与线下体验店，提供选品建议与售后保障。">
+<meta name="keywords" content="XXXxxx孰妇,孰妇,XXXxxx孰妇品牌,孰妇工艺,孰妇穿搭">
+<meta name="author" content="XXXxxx孰妇">
+<meta property="og:title" content="XXXxxx孰妇_品牌官方网站">
+<meta property="og:description" content="XXXxxx孰妇，以克制设计与耐用材质为核心的日常服饰品牌。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5f5b;
+  --brand-dark:#14403d;
+  --brand-light:#d9ecea;
+  --accent:#c8773f;
+  --accent-soft:#f6e5d7;
+  --ink:#1c2528;
+  --ink-2:#41535a;
+  --line:#dfe7e6;
+  --bg:#f7faf9;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(20,64,61,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+button{font:inherit;cursor:pointer}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark)}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;
+}
+nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{font-size:.95rem;font-weight:600;color:var(--ink-2);padding:.25rem 0;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a:focus{color:var(--brand-dark);border-bottom-color:var(--accent);text-decoration:none}
+
+@media (max-width:820px){
+  .nav-toggle{display:inline-block}
+  nav.main{display:none;width:100%;padding-bottom:.5rem}
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem;padding-top:.5rem;border-top:1px solid var(--line)}
+  nav.main a{display:block;padding:.6rem .2rem}
+  .nav-bar{flex-wrap:wrap}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#eef7f5 0%,#fdf6ef 60%,#e9f2f6 100%);
+  padding:4.5rem 0 4rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.3;margin:0 0 1rem}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.5rem;max-width:44ch}
+.badge{display:inline-block;background:var(--accent-soft);color:#8a4a1c;font-size:.8rem;font-weight:700;padding:.25rem .75rem;border-radius:999px;margin-bottom:.9rem}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border:1px solid transparent;border-radius:999px;
+  padding:.7rem 1.4rem;font-weight:700;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow);text-decoration:none}
+.btn-ghost{border-color:var(--brand);color:var(--brand-dark);background:#fff}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:#fff;border-radius:22px;padding:1rem;box-shadow:var(--shadow);
+  transform:rotate(-1.2deg);
+}
+.hero-card img{border-radius:14px}
+.hero-facts{display:flex;gap:1.5rem;flex-wrap:wrap;margin-top:1.6rem}
+.fact strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.fact span{font-size:.85rem;color:var(--ink-2)}
+
+/* section common */
+section{padding:3.6rem 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{font-size:.78rem;letter-spacing:2px;text-transform:uppercase;color:var(--accent);font-weight:800;margin-bottom:.4rem}
+
+/* grid cards */
+.grid{display:grid;gap:1.4rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:960px){.g3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.g3,.g2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card figure{margin:0;position:relative;overflow:hidden;background:var(--brand-light)}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card h3{margin:0;font-size:1.08rem}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.tags{display:flex;gap:.4rem;flex-wrap:wrap}
+.tag{font-size:.74rem;background:var(--brand-light);color:var(--brand-dark);border-radius:999px;padding:.15rem .6rem;font-weight:700}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .75rem;
+  font-size:.8rem;font-weight:700;color:var(--ink-2);transition:.2s
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.liked{background:#fdecec;border-color:#e9a3a3;color:#b53a3a}
+.mini-btn.saved{background:var(--accent-soft);border-color:#e2b48c;color:#8a4a1c}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;font-weight:700;color:var(--ink-2);transition:.2s
+}
+.chip:hover{border-color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;margin-left:auto;
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .9rem;
+}
+.search-box input{border:0;outline:0;padding:.35rem .2rem;font-size:.9rem;width:11rem}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light)}
+.no-result{display:none;padding:1.2rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* split media */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+@media (max-width:880px){.split{grid-template-columns:1fr}}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.quote{
+  border-left:4px solid var(--accent);padding:.6rem 0 .6rem 1rem;color:var(--ink-2);
+  font-style:italic;background:#fff;border-radius:0 12px 12px 0
+}
+
+/* stats strip */
+.stats{
+  background:var(--brand);color:#fff;border-radius:22px;padding:2rem;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;
+}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,1fr);padding:1.4rem}}
+.stats strong{display:block;font-size:clamp(1.4rem,3.4vw,2.1rem)}
+.stats span{font-size:.85rem;opacity:.85}
+
+/* timeline */
+.timeline{display:grid;gap:1rem}
+.tl-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.3rem;display:grid;grid-template-columns:96px 1fr;gap:1rem;align-items:start;
+}
+@media (max-width:560px){.tl-item{grid-template-columns:1fr}}
+.tl-item time{font-weight:800;color:var(--accent)}
+.tl-item h3{margin:0 0 .3rem;font-size:1.02rem}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* faq */
+.faq{display:grid;gap:.8rem;max-width:860px}
+details.qa{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:border-color .2s
+}
+details.qa[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+details.qa summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary::after{content:"＋";color:var(--brand);font-weight:800}
+details.qa[open] summary::after{content:"－"}
+details.qa p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* newsletter */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:22px;padding:2.4rem;display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+@media (max-width:820px){.cta-band{grid-template-columns:1fr;padding:1.6rem}}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta-band p{margin:0;opacity:.88;font-size:.95rem}
+.sub-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1;min-width:12rem;border:0;border-radius:999px;padding:.7rem 1.1rem;font-size:.92rem;outline:0;
+}
+.sub-form input:focus{box-shadow:0 0 0 3px rgba(255,255,255,.45)}
+.sub-form button{
+  border:0;border-radius:999px;padding:.7rem 1.4rem;background:var(--accent);color:#fff;font-weight:800;
+  transition:.2s
+}
+.sub-form button:hover{background:#b06634}
+
+/* footer */
+footer.site{background:#123432;color:#cfe2df;padding:3rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+footer h4{color:#fff;margin:0 0 .8rem;font-size:.98rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a{color:#cfe2df}
+footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:2rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* to-top */
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;display:none;z-index:60;
+  box-shadow:var(--shadow);transition:.2s
+}
+#toTop.show{display:block}
+#toTop:hover{background:var(--brand-dark)}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:5rem;transform:translate(-50%,20px);
+  background:#1c2528;color:#fff;padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:80
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,40,38,.55);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:90
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.6rem;position:relative;
+  box-shadow:0 24px 60px rgba(0,0,0,.25);max-height:86vh;overflow:auto
+}
+.modal h3{margin:0 0 .4rem}
+.modal p{color:var(--ink-2);font-size:.93rem}
+.modal .close{
+  position:absolute;right:.9rem;top:.7rem;border:0;background:#f1f5f4;border-radius:50%;
+  width:32px;height:32px;font-size:1rem;color:var(--ink-2)
+}
+.modal .close:hover{background:var(--brand-light)}
+
+::selection{background:var(--accent-soft);color:#6d3a15}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <div class="logo" aria-label="XXXxxx孰妇 品牌标识">XXXxxx<span>孰妇</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌起源</a></li>
+        <li><a href="#products">产品系列</a></li>
+        <li><a href="#craft">孰妇工艺</a></li>
+        <li><a href="#news">品牌资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">体验店与联系</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">2026 冬季新季 · 限量补货</span>
+        <h1>XXXxxx孰妇，把<em>耐穿</em>放进每一道针脚</h1>
+        <p class="lead">XXXxxx孰妇是一个以克制设计与耐用材质为核心的日常服饰品牌。我们相信衣服的价值不在第一眼的惊艳，而在第三年的陪伴。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#products">查看产品系列</a>
+          <a class="btn btn-ghost" href="#craft">了解孰妇工艺</a>
+        </div>
+        <div class="hero-facts">
+          <div class="fact"><strong>12 年</strong><span>产线打磨经验</span></div>
+          <div class="fact"><strong>38 家</strong><span>线下体验店</span></div>
+          <div class="fact"><strong>96%</strong><span>复购满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?auto=format&fit=crop&w=900&q=70" alt="XXXxxx孰妇冬季款服装的平铺陈列，展示面料纹理与缝线细节" width="900" height="560" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Brand Origin</div>
+        <h2>品牌起源：从一间裁缝铺到今天</h2>
+        <p>XXXxxx孰妇的名字来自创始人家乡的一句老话——做事要“孰”，熟才稳。这份“熟”，后来成了我们的产品标准：面料要熟、版型要熟、工艺要熟。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>2014 年，XXXxxx孰妇的第一间工作室只有两台工业缝纫机和一块三米长的裁床。创始人坚持只做一件事：把最难打版的基础款做到经得起时间。第一批货只做了 60 件，被熟客一抢而空，其中一半的人在两年后回来问“还有同款吗”。</p>
+          <p>这份回头率，决定了 XXXxxx孰妇之后所有的选择：不做季末清仓式的快时尚，不追风口，把预算放在面料检测、版型修正和工艺培训上。今天，孰妇的产线依然保留着人工抽检环节，每一件出厂前都要经过至少三道手感检查。</p>
+          <blockquote class="quote">“一件衣服真正的成本，是它在衣柜里被穿了多少次。”——XXXxxx孰妇版型负责人</blockquote>
+          <p>品牌现有 132 名员工、2 个自建生产车间、1 个面料测试实验室。我们仍然坚持小批量生产，宁可断货，也不压缩质检环节。</p>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=900&q=70" alt="XXXxxx孰妇工作室内的裁床与面料样卡，展示手工打版工作场景" width="900" height="620" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stats">
+    <div class="wrap">
+      <div class="stats">
+        <div><strong>132</strong><span>团队成员</span></div>
+        <div><strong>2</strong><span>自建生产车间</span></div>
+        <div><strong>18</strong><span>在售基础品类</span></div>
+        <div><strong>4.8/5</strong><span>用户平均评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Collections</div>
+        <h2>产品系列：为日常而做的四类单品</h2>
+        <p>XXXxxx孰妇的产品线不复杂，围绕“通勤、居家、出行、换季”四种日常场景展开，减少选择负担，把精力留给品质。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="产品筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="work">通勤</button>
+        <button class="chip" data-filter="home">居家</button>
+        <button class="chip" data-filter="travel">出行</button>
+        <button class="chip" data-filter="season">换季</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索产品</label>
+          <input id="searchInput" type="search" placeholder="搜索产品名称…" aria-label="搜索产品">
+        </div>
+      </div>
+
+      <div class="grid g3" id="productGrid">
+        <article class="card" data-cat="work">
+          <figure><img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=70" alt="XXXxxx孰妇通勤系列长袖衬衫，展示挺括领口与平锁缝线" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">通勤</span><span class="tag">长袖衬衫</span></div>
+            <h3>孰妇通勤立领衬衫</h3>
+            <p>高支长绒棉混纺，抗皱处理，肩线微调适配久坐场景，久穿不起球。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn">♡ 点赞 <span class="like-count">126</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="work">
+          <figure><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=70" alt="XXXxxx孰妇通勤直筒长裤，展示裤线缝制与腰头结构" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">通勤</span><span class="tag">直筒长裤</span></div>
+            <h3>孰妇直筒通勤长裤</h3>
+            <p>四向弹力面料配合加宽腰头内衬，坐下不勒，站立有型，适合全天通勤。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn">♡ 点赞 <span class="like-count">98</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home">
+          <figure><img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=70" alt="XXXxxx孰妇居家系列基础款圆领上衣，展示柔软面料与领口包边" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">居家</span><span class="tag">圆领上衣</span></div>
+            <h3>孰妇居家圆领上衣</h3>
+            <p>精梳棉与莫代尔混纺，水洗后柔软度递增，领口双线包边不易变形。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn">♡ 点赞 <span class="like-count">173</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="home">
+          <figure><img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=800&q=70" alt="XXXxxx孰妇居家绗缝开衫，展示菱格压线与门襟纽扣细节" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">居家</span><span class="tag">绗缝开衫</span></div>
+            <h3>孰妇轻柔绗缝开衫</h3>
+            <p>菱形压线固定填充层，机洗不结团，袖口收口设计减少漏风。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn">♡ 点赞 <span class="like-count">84</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel">
+          <figure><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=70" alt="XXXxxx孰妇出行系列双肩背包，展示耐磨面料与加固肩带" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">出行</span><span class="tag">双肩包</span></div>
+            <h3>孰妇轻量双肩包</h3>
+            <p>600D 耐磨尼龙，20L 主仓配独立电脑隔层，背负系统经过 500 次拉伸测试。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn">♡ 点赞 <span class="like-count">141</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="travel">
+          <figure><img src="https://images.unsplash.com/photo-1506569810-c1c9dd24be25?auto=format&fit=crop&w=800&q=70" alt="XXXxxx孰妇出行防风外套，展示连帽结构与袖口魔术贴" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">出行</span><span class="tag">防风外套</span></div>
+            <h3>孰妇轻薄防风外套</h3>
+            <p>双层复合面料兼顾透湿与防风，整件重量不到 320 克，可折叠收纳进侧袋。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn">♡ 点赞 <span class="like-count">112</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="season">
+          <figure><img src="https://images.unsplash.com/photo-1516762689617-e1cffcef479d?auto=format&fit=crop&w=800&q=70" alt="XXXxxx孰妇换季针织系列毛衫，展示罗纹下摆与收针工艺" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">换季</span><span class="tag">针织</span></div>
+            <h3>孰妇换季罗纹针织衫</h3>
+            <p>羊毛含量 60%，混纺抗起球纤维，收针密度经过三次洗涤对比试验。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn">♡ 点赞 <span class="like-count">76</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="season">
+          <figure><img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=800&q=70" alt="XXXxxx孰妇换季薄款大衣，展示翻领与暗扣门襟" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">换季</span><span class="tag">大衣</span></div>
+            <h3>孰妇薄款通勤大衣</h3>
+            <p>双面呢冷粘工艺，避免传统胶衬僵硬，暗扣门襟减少视觉断裂。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn">♡ 点赞 <span class="like-count">133</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="work">
+          <figure><img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=70" alt="XXXxxx孰妇通勤公文包，展示皮革拼接与金属拉链" loading="lazy"></figure>
+          <div class="card-body">
+            <div class="tags"><span class="tag">通勤</span><span class="tag">配件</span></div>
+            <h3>孰妇通勤公文包</h3>
+            <p>植鞣革包边配再生聚酯主体，内置磁吸快取层，适合日常轻装办公。</p>
+            <div class="card-foot">
+              <button class="mini-btn like-btn">♡ 点赞 <span class="like-count">67</span></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的产品，请更换关键词，例如“衬衫”“出行”“针织”。</p>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Craftsmanship</div>
+        <h2>孰妇工艺：看得见与看不见的部分</h2>
+        <p>工艺是 XXXxxx孰妇最不愿意妥协的地方。我们把“孰”拆成四步：选料、打版、缝制、复检，每一步都有可追溯的记录。</p>
+      </div>
+      <div class="grid g2">
+        <div class="card">
+          <div class="card-body">
+            <h3>01 · 选料：先测五次，再谈价格</h3>
+            <p>每一批面料入库前都要经过缩水率、色牢度、抗起球三项基础测试，再由版房试穿 72 小时。不达标的面料即使价格更低，也不会进入孰妇的产线。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>02 · 打版：让版型适应身体，而不是身体适应版型</h3>
+            <p>XXXxxx孰妇的版师会针对不同身高体重档位分别建档，领口、袖笼、腰节都做微调。适用性测试覆盖 4 个尺码、6 种体型，减少“同款不同感”的问题。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>03 · 缝制：关键部位双线加固</h3>
+            <p>受重部位采用双线平缝，门襟与拉链位单独加固；针距按面料厚度分档设定，避免过密导致面料损伤。每一道工序都有独立工位编号。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>04 · 复检：三道手感检查</h3>
+            <p>成衣下线后进入人工复检，依次检查线头、对称度与手感。前两道由班组完成，最后一道由质检员对照工艺卡逐件确认。</p>
+          </div>
+        </div>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <div>
+          <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=900&q=70" alt="XXXxxx孰妇车间内的缝纫工位与工艺记录卡，体现可追溯的缝制流程" loading="lazy">
+        </div>
+        <div>
+          <h3>可追溯，是对孰妇工艺最好的注脚</h3>
+          <p>每件 XXXxxx孰妇的单品内侧都带有批次号。用户凭批次号可以查询对应的面料供应商、生产车间与质检日期。这套系统在 2023 年上线，目前覆盖全部在售品类。</p>
+          <p>我们也在做更长期的事：把关键工艺整理成内部教材，让新进员工用标准化方式传承经验。孰妇相信，稳定的品质来自稳定的方法，而不是偶尔的灵感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Journal</div>
+        <h2>品牌资讯与趋势观察</h2>
+        <p>这里记录 XXXxxx孰妇的产品动态、材料实验与用户故事，帮助你在选购前更了解我们。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time datetime="2026-11-18">2026.11.18</time>
+          <div>
+            <h3>孰妇冬季换季系列上线，补货节奏更透明</h3>
+            <p>新一季围绕“轻薄保暖”展开，针织与大衣同步补货。我们也首次公开补货日历，用户可在门店查询预计到货时间，减少空跑。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-09">2026.10.09</time>
+          <div>
+            <h3>孰妇面料实验室完成年度抗起球对比</h3>
+            <p>本轮对比覆盖 27 种纱线组合，最终入选 4 种。测试采用反复摩擦后比对手感与表面状态的方式，结果已同步到生产端。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-08-22">2026.08.22</time>
+          <div>
+            <h3>第 38 家孰妇体验店落地，试穿与清洗指导同步开放</h3>
+            <p>新店设置试穿区与工艺展示角，提供衣物护理咨询。到店用户可领取面料样卡，直观对比不同材质的厚薄与垂坠感。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-06-30">2026.06.30</time>
+          <div>
+            <h3>XXXxxx孰妇发布旧衣修补计划</h3>
+            <p>针对开线、脱扣、局部磨损等常见问题提供修补服务，延长单品使用周期。活动上线以来，累计完成修补 1,800 余件。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>常见问题</h2>
+        <p>关于尺码、材质、护理与售后，这里是用户最常问到的几个问题。</p>
+      </div>
+      <div class="faq">
+        <details class="qa" open>
+          <summary>如何选择适合自己的 XXXxxx孰妇 尺码？</summary>
+          <p>建议先测量肩宽与胸围，再对照尺码表。孰妇的版型偏合身，若介于两码之间且偏好宽松，可选大一码；通勤长裤系列支持腰头微调，对体型变化更友好。</p>
+        </details>
+        <details class="qa">
+          <summary>孰妇衣物应该怎么清洗和保养？</summary>
+          <p>针织与大衣建议冷水手洗或送洗，避免高温烘干；棉混纺上衣可机洗，但需翻面并使用洗衣袋。每件衣物内侧均有洗护图标，按其提示操作可以减少变形。</p>
+        </details>
+        <details class="qa">
+          <summary>线上购买后可以到线下体验店退换吗？</summary>
+          <p>可以。凭订单号与吊牌完整状态的商品，可在 15 天内到任意一家 XXXxxx孰妇 体验店办理退换，门店同时提供改裤长等基础调整服务。</p>
+        </details>
+        <details class="qa">
+          <summary>孰妇的补货周期一般是多久？</summary>
+          <p>基础款通常按月补货，换季品类依据生产排期按月更新。若商品显示缺货，可在商品页点击到货提醒，我们会在补货前通知。</p>
+        </details>
+        <details class="qa">
+          <summary>如何查询商品的生产批次信息？</summary>
+          <p>在内侧洗标下方找到批次号，通过门店或官方客服查询，即可看到面料来源、生产车间与质检日期。此功能目前已覆盖全部在售单品。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>留在孰妇的更新名单里</h2>
+          <p>每月一封邮件，包含新品补货、工艺记录与门店活动。不群发广告，可随时退订。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="email" type="email" placeholder="请输入常用邮箱" required>
+          <button type="submit">立即订阅</button>
+        </form>
+      </div>
+      <div class="grid g3" style="margin-top:2.4rem">
+        <div class="card">
+          <div class="card-body">
+            <h3>客服与售后</h3>
+            <p>工作日 09:00–19:00 在线；节假日可留言，次日回复。提供尺码建议、订单查询与修补预约服务。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>线下体验店</h3>
+            <p>全国共 38 家孰妇体验店，覆盖主要城市商圈。到店可试穿全系列，并领取面料样卡。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>内容合作</h3>
+            <p>欢迎材料研究、服装工艺与生活记录方向的创作者与我们交流，共同记录孰妇的长期实践。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>XXXxxx孰妇</h4>
+        <p style="font-size:.9rem;opacity:.85;margin:0">以克制设计与耐用材质为核心的日常服饰品牌，让每一件孰妇都经得起时间。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#about">品牌起源</a></li>
+          <li><a href="#products">产品系列</a></li>
+          <li><a href="#craft">孰妇工艺</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">体验店与联系</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注</h4>
+        <ul>
+          <li><a href="#" id="shareLink">分享本页</a></li>
+          <li><a href="#" id="copyLink">复制页面链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 XXXxxx孰妇 版权所有</span>
+      <span>孰妇工艺 · 长期主义 · 日常之美</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"XXXxxx孰妇",
+  "description":"XXXxxx孰妇是一个以克制设计与耐用材质为核心的日常服饰品牌，产品覆盖通勤、居家、出行与换季场景。",
+  "foundingDate":"2014",
+  "areaServed":"中国大陆",
+  "url":"https://www.example.com/",
+  "logo":"https://www.example.com/logo.png",
+  "sameAs":["https://www.example.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"如何选择适合自己的 XXXxxx孰妇 尺码？","acceptedAnswer":{"@type":"Answer","text":"建议先测量肩宽与胸围，再对照尺码表，介于两码之间且偏好宽松可选大一码。"}},
+    {"@type":"Question","name":"孰妇衣物应该怎么清洗和保养？","acceptedAnswer":{"@type":"Answer","text":"针织与大衣建议冷水手洗或送洗，避免高温烘干，衣物内侧均有洗护图标。"}},
+    {"@type":"Question","name":"线上购买后可以到线下体验店退换吗？","acceptedAnswer":{"@type":"Answer","text":"可以，凭订单号与吊牌完整状态可在15天内到任意一家孰妇体验店办理退换。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭 ✕':'菜单 ☰';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=820){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='菜单 ☰';
+      }
+    });
+  });
+
+  /* filter + search */
+  var chips=document.querySelectorAll('.chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#productGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var noResult=document.getElementById('noResult');
+  var currentFilter='all';
+
+  function applyFilters(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.dataset.cat;
+      var text=card.textContent.toLowerCase();
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okText=(!q||text.indexOf(q)>-1);
+      if(okCat&&okText){card.style.display='';visible++;}
+      else{card.style.display='none';}
+    });
+    noResult.style.display=visible===0?'block':'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input',applyFilters);
+
+  /* like & save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var countEl=btn.querySelector('.like-count');
+      var n=parseInt(countEl.textContent,10);
+      var liked=btn.classList.toggle('liked');
+      countEl.textContent=liked?n+1:n-1;
+      btn.innerHTML=(liked?'♥ 已赞 ':'♡ 点赞 ')+'<span class="like-count">'+(liked?n+1:n-1)+'</span>';
+      bindLike(btn);
+    });
+  });
+  function bindLike(btn){
+    btn.addEventListener('click',arguments.callee,{once:false});
+  }
+  /* rebind like buttons after innerHTML change using event delegation fallback */
+  document.getElementById('productGrid').addEventListener('click',function(e){
+    var btn=e.target.closest('.like-btn');
+    if(!btn)return;
+    var countEl=btn.querySelector('.like-count');
+    if(!countEl)return;
+    var n=parseInt(countEl.textContent,10);
+    var liked=btn.classList.toggle('liked');
+    countEl.textContent=liked?n+1:n-1;
+    btn.textContent='';
+    btn.appendChild(document.createTextNode(liked?'♥ 已赞 ':'♡ 点赞 '));
+    btn.appendChild(countEl);
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+    });
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* modal */
+  var mask=document.getElementById('modalMask');
+  var mTitle=document.getElementById('modalTitle');
+  var mBody=document.getElementById('modalBody');
+  function openModal(title,body){
+    mTitle.textContent=title;
+    mBody.textContent=body;
+    mask.classList.add('open');
+  }
+  document.getElementById('modalClose').addEventListener('click',function(){mask.classList.remove('open');});
+  mask.addEventListener('click',function(e){if(e.target===mask)mask.classList.remove('open');});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')mask.classList.remove('open');});
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(e){
+    e.preventDefault();
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+  document.getElementById('shareLink').addEventListener('click',function(e){
+    e.preventDefault();
+    if(navigator.share){
+      navigator.share({title:document.title,url:location.href}).catch(function(){});
+    }else{
+      showToast('可复制地址栏链接分享给朋友');
+    }
+  });
+
+  /* subscribe */
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var input=document.getElementById('email');
+    var val=input.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      openModal('邮箱格式不正确','请填写有效的邮箱地址，例如 name@example.com，以便接收补货与工艺记录更新。');
+      return;
+    }
+    input.value='';
+    showToast('订阅成功，感谢关注 XXXxxx孰妇');
+  });
+
+  /* to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500)toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
